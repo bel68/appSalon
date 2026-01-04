@@ -1,0 +1,38 @@
+@use 'base/variables' as v;
+
+.citas {
+    
+    list-style: none;
+    padding: 0;
+
+    li{
+        padding: 1rem;
+        border-top: 1px solid v.$blanco ;
+        p{
+            font-weight: v.$bold;
+            color: v.$azul;
+        }   
+
+        span,
+        .servicios{
+            font-weight: v.$regular;
+            color: v.$blanco;
+        }
+
+        &:hover {
+            background-color: rgba($color: #222222, $alpha: 1.0);
+        }
+    }
+}
+
+.servicios {
+    @extend .citas;
+
+    .boton {
+        margin: 0;
+    }
+    .boton,
+    .boton-eliminar{
+        margin: 0;
+    }
+}
